@@ -605,6 +605,8 @@ export default function Cozinha() {
       ? `^CF0,22\n^FO20,20^FDEtiqueta ${dados.numero}/${dados.total}^FS\n`
       : ''
     return `^XA
+^PW448
+^LL640
 ^CI28
 ^LH0,0
 ${contador}^CF0,34
@@ -648,6 +650,8 @@ ${contador}^CF0,34
       ? `^CF0,22\n^FO20,20^FDEtiqueta ${dados.numero}/${dados.total}^FS`
       : ''
     return `^XA
+^PW448
+^LL640
 ^CI28
 ^LH0,0
 ${contador}^CF0,34
@@ -709,6 +713,8 @@ ${contador}^CF0,34
       ? `^CF0,22\n^FO20,20^FDEtiqueta ${dados.numero}/${dados.total}^FS\n`
       : ''
     return `^XA
+^PW448
+^LL640
 ^CI28
 ^LH0,0
 ${contador}^CF0,34
@@ -740,6 +746,8 @@ ${contador}^CF0,34
       ? `^CF0,22\n^FO20,20^FDEtiqueta ${dados.numero}/${dados.total}^FS\n`
       : ''
     return `^XA
+^PW448
+^LL640
 ^CI28
 ^LH0,0
 ${contador}^CF0,34
